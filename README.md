@@ -82,8 +82,8 @@ me.say_hi()
 
 ---
 
-### 🖥️ Software Developer Intern
-**Shine Dezign Pvt. Ltd.** &nbsp;|&nbsp; 🗓️ 3 Months
+### 🖥️ Software Developer 
+**Shine Dezign Pvt. Ltd.** &nbsp;|&nbsp; 🗓️ 9 Months
 
 - Built PHP-based web apps with clean backend architecture
 - Optimized server-side logic & responsive UI integrations
