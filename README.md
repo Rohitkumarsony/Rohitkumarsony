@@ -30,7 +30,7 @@
 <!-- QUICK STATS PILLS -->
 <p>
   <img src="https://img.shields.io/badge/17%2B%20AI%20Projects-Shipped-a78bfa?style=flat-square" />
-  <img src="https://img.shields.io/badge/2%2B%20Years-Production%20AI-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/3%2B%20Years-Production%20AI-7c3aed?style=flat-square" />
   <img src="https://img.shields.io/badge/15%2B%20Technologies-Mastered-6d28d9?style=flat-square" />
   <img src="https://img.shields.io/badge/CGPA-8.5%2F10-4c1d95?style=flat-square" />
 </p>
@@ -47,7 +47,7 @@ class RohitKumar:
         self.name = "Rohit Kumar"
         self.current_role = "AI/ML Engineer | Data Scientist | IoT Engineer | Automation Engineer | Backend Engineer"
         self.company = "Suffescom Solutions Pvt. Ltd • March 2026 | June 2026"
-        self.past_exp = "Eminence Internet Technology Pvt. Ltd. | Associate AI/ML Engineer | 2+ Years Industry Experience"
+        self.past_exp = "Eminence Internet Technology Pvt. Ltd. | Associate AI/ML Engineer | 3+ Years Industry Experience"
         self.education = "B.Tech CSE • SVIET • CGPA: 8.5/10 (2020-2024)"
         self.location = "Punjab, India 🇮🇳"
         self.focus = "LLM Engineering | RAG Systems | AI Agents | Deep Learning | MLOps | Cloud AI Deployment"
