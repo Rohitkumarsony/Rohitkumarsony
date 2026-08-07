@@ -82,11 +82,15 @@ me.say_hi()
 
 ---
 
-### 🖥️ Software Developer 
-**Shine Dezign Pvt. Ltd.** &nbsp;|&nbsp; 🗓️ 9 Months
+### 🖥️ Software Developer
 
-- Built PHP-based web apps with clean backend architecture
-- Optimized server-side logic & responsive UI integrations
+**Shine Dezign Pvt. Ltd.** | 🗓️ 9 Months
+
+- Developed and maintained scalable web applications with a focus on clean backend architecture.
+- Designed and implemented efficient server-side solutions to improve application performance and reliability.
+- Collaborated with cross-functional teams to deliver high-quality software solutions aligned with business requirements.
+- Optimized application workflows, resulting in improved system efficiency and user experience.
+- Participated in debugging, testing, deployment, and ongoing maintenance of production applications.
 
 </td>
 <td valign="top" width="45%">
