@@ -1,339 +1,161 @@
-<div align="center">
+<h1 align="center">Hi, I'm Rohit 👋</h1>
 
-<!-- ANIMATED HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rohit%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20LLM%20Systems%20%7C%20AI%20Agents%20%7C%20MLOps&descAlignY=60&descAlign=50&descColor=a78bfa" />
+<p align="center">
+  AI/ML Engineer in Mohali, India. I build LLM systems that have to survive real users.
+</p>
 
-<!-- TYPING ANIMATION -->
-<a href="https://github.com/Rohitkumarsony">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=750&lines=🤖+Building+Production-Grade+AI+%26+ML+Systems;🧠+LLM+Engineer+%7C+RAG+Architect+%7C+Fine-Tuning;⚡+Multi-Agent+AI+%7C+LangGraph+%7C+Transformers;🔬+Deep+Learning+%7C+CNNs+%7C+Audio+%26+Vision+AI;🚀+Shipping+AI+from+Research+to+Production">
-</a>
+<p align="center">
+  <a href="https://rohitai.in"><img src="https://img.shields.io/badge/Portfolio-rohitai.in-111827?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/rohit-kumar-0993ab232"><img src="https://img.shields.io/badge/LinkedIn-Rohit%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://huggingface.co/rohitkumarai"><img src="https://img.shields.io/badge/Hugging%20Face-rohitkumarai-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /></a>
+  <a href="mailto:rohitkrsoni1999@gmail.com"><img src="https://img.shields.io/badge/Email-rohitkrsoni1999%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
 
+---
+
+### A bit about me
+
+I've spent about 3 years turning AI ideas into things people actually use: RAG search, agents that call real tools, voice assistants you can talk to over the phone, and the data pipelines behind them.
+
+The part I enjoy most is what happens after the demo works. That's when you find out what breaks when two requests arrive at the same moment, why the response took 6 seconds, or how to make sure an LLM writing SQL can't drop a table. Most of my work is fixing those problems.
+
+Right now I'm an **Assistant Manager, Tech Development (AI/ML)** at **ECOS (India) Mobility & Hospitality**, leading work on a multilingual AI assistant for ride booking and trip management, over chat and real-time voice.
+
+> Most of my production code lives in private company repos. What you see here are side projects, experiments and things I've built to learn.
+
+---
+
+### What I'm working on
+
+- 🚗 **Agentic ride assistant at ECOS.** Text and speech-to-speech in any language (English, Hindi, Arabic, Spanish so far), built on LangGraph and MCP tools
+- ⚡ **Making it fast.** We cut average response time by about 70% by measuring model, tool, database and context-loading time separately, then moving blocking work off the response path
+- 🗄️ **Text-to-SQL for business users** with three layers of safety: query validation, execution limits and a read-only database user
+- 📊 **PySpark and Kafka pipelines** for high-volume transaction data, feeding demand forecasting and anomaly detection models
+
+---
+
+### Experience
+
+| Role | Company | When |
+|:--|:--|:--|
+| Assistant Manager, Tech Development (AI/ML) | ECOS (India) Mobility & Hospitality Ltd. | Sep 2026 – now |
+| AI/ML Engineer | Suffescom Solutions | Mar 2026 – Jun 2026 |
+| Associate AI/ML Engineer | Eminence Internet Technology | Apr 2024 – Mar 2026 |
+| Software Developer | Code Insects | Jan 2024 – Mar 2024 |
+| Software Developer | Shine Dezign | Jun 2023 – Sep 2023 |
+
+<details>
+<summary><b>What I did at each place</b></summary>
 <br/>
 
-<!-- PROFILE BADGES -->
+**ECOS (India) Mobility & Hospitality**
+- Leading the multilingual agentic assistant covering 3 workflows: ride booking, tracking and trip management
+- ~70% lower average response time after profiling each stage of the pipeline
+- Natural-language-to-SQL with validation, execution controls and read-only access
+- 4-stage PySpark + Kafka pipelines (ingest, clean, validate, aggregate) plus forecasting and anomaly models
+
+**Suffescom Solutions**
+- AI backends for clients as Dockerized FastAPI services on AWS EC2, with CI/CD gates that only ship a model if it matches or beats the current one
+- RAG chatbots over company documents (Pinecone, ChromaDB) with metadata filters and cited sources
+- Multi-agent workflows in LangGraph and CrewAI with fixed agent roles, tool boundaries and retries, reaching client systems only through scoped MCP tools
+- SFT and LoRA/QLoRA fine-tuning of open-source LLMs, about 12% better accuracy on a held-out test set
+
+**Eminence Internet Technology**
+- RAG knowledge search on LangChain, LlamaIndex, Pinecone and ChromaDB, serving 100K+ queries a day
+- Agentic workflows taken from prototype to production: intent routing, tool calling, memory, multi-step execution
+- Real-time voice assistants over WebSockets and WebRTC, with Deepgram, ElevenLabs and Twilio and automatic fallback between them
+- Fine-tuned BERT, T5 and LLaMA, each benchmarked against a baseline before release
+- Async FastAPI services on PostgreSQL and Redis with concurrency control, idempotent requests and timeouts
+- n8n, Zapier and Zoho automations that saved the team about 10 hours a week
+
+</details>
+
+---
+
+### Projects I'm proud of
+
+**🚕 Agentic Ride Booking & Trip Assistant (text + voice)**
+`LangGraph` `Gemini` `MCP` `FastAPI` `WebSockets` `Redis` `MongoDB` `MySQL` `ElevenLabs`
+
+One pipeline serves both chat and speech-to-speech: intent check, context summary, role-based authorization, parameterized retrieval, then filtering of sensitive fields, all over read-only MCP tools. The hardest part was concurrency. Two messages from the same user arriving together could create a double booking, so it uses per-user ordered processing, expiring Redis locks, idempotency keys, consistent lock ordering and safe retries. Summaries and chat history are written in background threads so they never slow down the reply.
+
+**🏥 Healthcare Voice Appointment Agent**
+`LangGraph` `Twilio` `Deepgram` `ElevenLabs` `FAISS` `RapidFuzz` `PostgreSQL` `Redis`
+
+A phone agent that books, reschedules and cancels appointments. It maps symptoms to the right specialty using BGE embeddings in FAISS and escalates urgent calls. Speech-to-text often gets names wrong, so it fuzzy-matches with RapidFuzz and only updates a record above a confidence threshold, after reading it back to the caller. Double booking is blocked by Redis slot holds plus a unique doctor-slot constraint in Postgres.
+
+**🎧 Deepfake Audio Detection**
+`Wav2Vec2` `PyTorch` `scikit-learn` `FastAPI`
+
+Tells real voices from AI-generated ones using Wav2Vec2 embeddings and a set of classifiers benchmarked against each other. Reached 97.7% accuracy and is served through a FastAPI endpoint.
+
+**📉 Sales Decline Root-Cause Analysis & Forecasting**
+`Pandas` `statsmodels` `LightGBM` `SHAP` `Prophet` `Streamlit`
+
+Splits sales into trend, seasonality and structural change, with statistical tests to separate a real decline from a normal seasonal dip. LightGBM + SHAP measure how much price, promotion, product, region and channel each contribute. Prophet forecasts reach about 9% MAPE with time-based validation that avoids leakage. Everything is in a Streamlit dashboard with drill-downs.
+
+**🔍 Visual Quality Inspection**
+`OpenCV` `PyTorch` `Albumentations` `FastAPI` `Docker`
+
+Defect detection with transfer-learning CNNs. 0.93 precision and 0.91 recall, better than the classical computer-vision baseline it replaced. Runs as a Dockerized FastAPI service with GPU request batching.
+
+<details>
+<summary><b>More things I've built</b></summary>
+<br/>
+
+- **Real-time data pipeline & ETL platform:** Kafka + Spark with idempotent writes and data-quality checks
+- **Agentic learning & evaluation engine:** a physics tutor that answers from textbook pages with citations (Pinecone, MySQL, Neo4j, MCP)
+- **Business forecasting & demand prediction:** LightGBM and Prophet with SHAP explanations and anomaly detection
+- **Distributed web scraping engine:** Selenium workers fed from Redis queues
+- **IoT smart TV control:** an MQTT + ADB bridge for Hisense and Fire TV
+- **Multi-agent workflows in n8n:** OpenAI agents routed by intent, with MongoDB memory
+- **[MCP tutorial](https://mcp-tutorial-tan.vercel.app):** a hands-on walkthrough of the Model Context Protocol
+
+</details>
+
+---
+
+### Tools I use
+
 <p>
-  <a href="https://www.linkedin.com/in/rohit-kumar-0993ab232">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://huggingface.co/rohitkumarai">
-    <img src="https://img.shields.io/badge/🤗%20HuggingFace-FFD21F?style=for-the-badge&logoColor=black" />
-  </a>
-  <a href="https://rohitai.in">
-    <img src="https://img.shields.io/badge/Portfolio-FF5733?style=for-the-badge&logo=About.me&logoColor=white" />
-  </a>
-  <a href="mailto:rohitkrsoni1999@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Rohitkumarsony&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,redis,docker,aws,linux,git,githubactions&perline=15" />
 </p>
 
-<!-- QUICK STATS PILLS -->
-<p>
-  <img src="https://img.shields.io/badge/17%2B%20AI%20Projects-Shipped-a78bfa?style=flat-square" />
-  <img src="https://img.shields.io/badge/3%2B%20Years-Production%20AI-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/15%2B%20Technologies-Mastered-6d28d9?style=flat-square" />
-  <img src="https://img.shields.io/badge/CGPA-8.5%2F10-4c1d95?style=flat-square" />
+<details>
+<summary><b>Full list</b></summary>
+<br/>
+
+- **LLMs & agents:** LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, MCP, tool calling, text-to-SQL, Ragas, OpenAI, Gemini, Claude, LLaMA
+- **Fine-tuning:** SFT, LoRA, QLoRA, Hugging Face Transformers, BERT, T5
+- **ML & data science:** PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Prophet, statsmodels, SHAP, Pandas, NumPy
+- **Voice:** Whisper, Deepgram, ElevenLabs, Twilio, WebRTC, streaming STT/TTS
+- **Data engineering:** PySpark, Apache Kafka, ETL
+- **Databases & vector stores:** PostgreSQL, MySQL, MongoDB, Redis, Neo4j, Pinecone, ChromaDB, Qdrant, FAISS
+- **Backend:** FastAPI, Flask, Django, AsyncIO, Celery, WebSockets
+- **MLOps:** Docker, CI/CD, DVC, model versioning and monitoring, AWS (EC2, S3)
+- **Automation:** n8n, Zapier, Zoho, Selenium, Playwright, Scrapy
+
+</details>
+
+---
+
+### Things I care about when building
+
+- **Measure first.** Before optimizing, I time each stage separately. The slow part is usually not the one you expect
+- **LLMs get the least access possible.** Read-only users, scoped tools, validated queries
+- **Retries must be safe.** Idempotency keys and locks, because users double-tap and networks retry
+- **A new model has to beat the old one** on a held-out set before it ships
+
+---
+
+### Currently learning
+
+Better LLM evaluation, cheaper inference (quantization and batching), and multimodal agents that work with voice and vision together.
+
+---
+
+<p align="center">
+  B.Tech CSE, Swami Vivekanand Institute of Engineering & Technology (2020–2024)<br/><br/>
+  Open to conversations about AI engineering roles, LLM systems and interesting problems.<br/>
+  The easiest way to reach me is <a href="mailto:rohitkrsoni1999@gmail.com">email</a> or <a href="https://www.linkedin.com/in/rohit-kumar-0993ab232">LinkedIn</a>.
 </p>
-
-</div>
-
----
-
-## 🧬 About Me
-
-```python
-class RohitKumar:
-    def __init__(self):
-        self.name = "Rohit Kumar"
-        self.current_role = "AI/ML Engineer | Data Scientist | IoT Engineer | Automation Engineer | Backend Engineer"
-        self.company = "Suffescom Solutions Pvt. Ltd • March 2026 | June 2026"
-        self.past_exp = "Eminence Internet Technology Pvt. Ltd. | Associate AI/ML Engineer | 3+ Years Industry Experience"
-        self.education = "B.Tech CSE • SVIET • CGPA: 8.5/10 (2020-2024)"
-        self.location = "Punjab, India 🇮🇳"
-        self.focus = "LLM Engineering | RAG Systems | AI Agents | Deep Learning | MLOps | Cloud AI Deployment"
-        self.skills = "Python | FastAPI | Transformers | Fine-Tuning | Computer Vision | NLP | Aws | Docker | APIs | Full Stack Development | IoT Systems"
-        self.current_work = "Building production-grade AI systems, scalable ML pipelines, automation platforms, and enterprise solutions."
-        self.contact = "rohitkrsoni1999@gmail.com"
-        self.fun_fact = "I turn AI ideas into real production products 🚀"
-
-    def say_hi(self):
-        print('Thanks for visiting! Let’s build the future of AI together.')
-
-me = RohitKumar()
-me.say_hi()
-```
----
-
-## 💼 Professional Experience
-
-<table>
-<tr>
-<td valign="top" width="55%">
-
-### 🏢 Associate AI/ML Engineer
-**Eminence Internet Technology Pvt. Ltd.**
-📍 Mohali, India &nbsp;|&nbsp; 🗓️ Apr 2024 — March 2026
-
-- 🏗️ Architected **production AI/ML systems** using LangChain & LangGraph
-- 📦 Built **enterprise RAG systems** using ChromaDB & Pinecone for high-accuracy document retrieval
-- 🎙️ Built **real-time voice AI** with WebSocket, TTS/STT & emotion detection
-- 🧠 Fine-tuned **BERT, T5, LLaMA** transformers for domain-specific tasks
-- 🔁 Developed **MLOps pipelines** for versioning, monitoring & auto-deployment
-
----
-
-### 🖥️ Software Developer
-
-**Shine Dezign Pvt. Ltd.** | 🗓️ 9 Months
-
-- Developed and maintained scalable web applications with a focus on clean backend architecture.
-- Designed and implemented efficient server-side solutions to improve application performance and reliability.
-- Collaborated with cross-functional teams to deliver high-quality software solutions aligned with business requirements.
-- Optimized application workflows, resulting in improved system efficiency and user experience.
-- Participated in debugging, testing, deployment, and ongoing maintenance of production applications.
-
-</td>
-<td valign="top" width="45%">
-
-### 🎓 Education
-
-**B.Tech — Computer Science & Engineering**
-Swami Vivekanand Institute of Engineering & Technology
-📍 Banur, Punjab &nbsp;|&nbsp; 🏅 CGPA: **8.5 / 10**
-
----
-
-### 🎯 Impact Numbers
-
-| Metric | Value |
-|:---|:---|
-| 🚀 AI Projects Shipped | **17+** |
-| 🎯 Best Model Accuracy | **97–98%** |
-| 🧠 Transformers Fine-Tuned | **5+** |
-| ⏱️ Voice AI Latency | **~1.5s** |
-| 🕷️ Sites Scraped Reliably | **500+** |
-
-</td>
-</tr>
-</table>
-
----
-
-## 🔥 Featured Projects
-
-> Production-grade AI & ML systems — built, fine-tuned, and deployed.
-
----
-
-### 🤖 1. Multi-Agent RAG System — LangGraph
-> **What it does:** A smart Q&A system where multiple AI agents work together — one searches documents, one checks facts, another writes the final answer. Instead of one AI doing everything, each agent has a specific job, making answers more accurate and reliable.
->
-> **Why it matters:** Traditional RAG gives one response from one model. This system routes the question to the right agent, cross-checks facts, and returns verified answers — like a team of specialists vs one generalist.
-
-```
-📦 Stack   →  LangGraph • Pinecone • FastAPI • Redis
-🎯 Result  →  97–98% answer accuracy on domain-specific queries
-⚡ Feature →  Dynamic agent routing with persistent conversation memory
-```
-
----
-
-### 🎤 2. Ultra-Low Latency Voice AI (~1.5s)
-> **What it does:** You speak → AI listens, thinks, and speaks back — all within 1.5 seconds. It transcribes your voice, passes it to an LLM, and reads the answer back to you using natural-sounding speech.
->
-> **Why it matters:** Most voice assistants take 3–5 seconds. This pipeline is optimized end-to-end: fast STT, ultra-fast Groq inference, streaming TTS — making the conversation feel instant and natural.
-
-```
-📦 Stack   →  Deepgram STT • Groq LLM • ElevenLabs TTS • ChromaDB
-🎯 Result  →  Consistent ~1.5s end-to-end response latency
-⚡ Feature →  Fully streaming pipeline + vector-based knowledge retrieval
-```
-
----
-
-### 🎯 3. LLaMA 3.1 (8B) Command Intent Classifier
-> **What it does:** Takes a Linux command or plain English sentence like *"delete all log files older than 7 days"* and correctly identifies what the user wants to do — no manual parsing needed.
->
-> **Why it matters:** Instead of training from scratch, LLaMA 3.1 8B was fine-tuned using LoRA (a lightweight technique that trains only a small part of the model), making it fast and efficient to train on custom DevOps data.
-
-```
-📦 Stack   →  LLaMA 3.1 8B • LoRA • HuggingFace Transformers • PyTorch
-🎯 Result  →  97% classification accuracy on custom intent dataset
-⚡ Feature →  LoRA fine-tuning — efficient training without full model retraining
-```
-
----
-
-### 🧠 4. Deepfake Audio Detection — Wav2Vec2
-> **What it does:** Given an audio clip, the system tells you whether it's a real human voice or AI-generated speech. It extracts deep audio features using Facebook's Wav2Vec2 transformer, then classifies them with ML models.
->
-> **Why it matters:** AI voice cloning is a growing threat — this system provides a reliable detection layer. Trained on 70,000 real + fake audio samples and benchmarked across 3 ML classifiers to find the best performer.
-
-```
-📦 Stack   →  Wav2Vec2 • Scikit-Learn • PyTorch • Audio ML
-🎯 Result  →  97% detection accuracy on 70K real-world audio samples
-⚡ Feature →  768-dimensional audio embeddings + multi-model benchmarking
-```
-
----
-
-### 🎙️ 5. AI Podcast Intelligence Platform
-> **What it does:** Upload a podcast → the system automatically identifies each speaker, filters background music, transcribes everything, summarizes key points, analyzes the emotional tone over time, and lets you search across the entire episode using natural language.
->
-> **Why it matters:** Manually reviewing long podcasts takes hours. This platform automates the entire analysis pipeline — from raw audio to searchable, structured insights — using AI at every step.
-
-```
-📦 Stack   →  AssemblyAI • LangChain • Pinecone • AWS S3 • WebSocket
-🎯 Result  →  Full end-to-end automation from raw audio to searchable insights
-⚡ Feature →  Sliding-window chunking handles long episodes beyond LLM limits
-```
-
----
-
-### 🕷️ 6. ML-Powered Intelligent Web Scraper
-> **What it does:** A scraper that can actually handle websites that fight back — random popups, cookie banners, CAPTCHAs, and anti-bot blocks. A trained CNN model detects and dismisses popups automatically so scraping never gets stuck.
->
-> **Why it matters:** Standard scrapers break the moment a popup appears. This system uses a computer vision model to see and handle any popup just like a human would — enabling reliable, uninterrupted data extraction across 50+ websites.
-
-```
-📦 Stack   →  Selenium • CNN • BeautifulSoup • Computer Vision • Python
-🎯 Result  →  98% popup detection & handling accuracy across 50+ sites
-⚡ Feature →  Headless Chrome + ML-driven interaction for full automation
-```
-
----
-
-### 😷 7. Face Mask Detection — MobileNetV2 Transfer Learning
-> **What it does:** Point a camera at someone and the system instantly tells you whether they're wearing a mask or not — in real time. It also accepts image URLs, so it can be integrated into any web service or monitoring dashboard.
->
-> **Why it matters:** Instead of training a CNN from zero (which takes days), MobileNetV2's pre-trained weights were reused and fine-tuned — a technique called Transfer Learning — achieving high accuracy with far less data and compute.
-
-```
-📦 Stack   →  TensorFlow • MobileNetV2 • Transfer Learning • KaggleHub
-🎯 Result  →  98% binary classification accuracy (Mask / No Mask)
-⚡ Feature →  URL-based inference ready for real-world deployment
-```
-
----
-
-## 🧰 Full Tech Stack
-
-<div align="center">
-
-### 🤖 AI / ML & Deep Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗%20Transformers-FFD21F?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-### 🧠 DL Models & Architectures
-![BERT](https://img.shields.io/badge/BERT-412991?style=for-the-badge&logoColor=white)
-![T5](https://img.shields.io/badge/T5%20Transformer-FF6F00?style=for-the-badge&logoColor=white)
-![LLaMA](https://img.shields.io/badge/LLaMA%203.1-0467DF?style=for-the-badge&logoColor=white)
-![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Wav2Vec2](https://img.shields.io/badge/Wav2Vec2-FFD21F?style=for-the-badge&logoColor=black)
-![LoRA](https://img.shields.io/badge/LoRA%20Fine--Tuning-EE4C2C?style=for-the-badge&logoColor=white)
-![CNN](https://img.shields.io/badge/CNN-5C3EE8?style=for-the-badge&logoColor=white)
-
-### 🦜 LLM & Agent Frameworks
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-6933FF?style=for-the-badge&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-F55036?style=for-the-badge&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
-
-### 🗄️ Vector DBs & Storage
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0081CB?style=for-the-badge&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ☁️ Backend & Infrastructure
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20S3-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 🎙️ Voice & Audio AI
-![Deepgram](https://img.shields.io/badge/Deepgram%20STT-00BCD4?style=for-the-badge&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs%20TTS-000000?style=for-the-badge&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AssemblyAI](https://img.shields.io/badge/AssemblyAI-3B82F6?style=for-the-badge&logoColor=white)
-
-### 🔧 Automation & Scraping
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-
-</div>
-
----
-
-## 🎯 Expertise Depth
-
-```
-🦜  LLM Engineering & RAG      
-🤖  Multi-Agent AI (LangGraph)  
-🧠  Transformer Fine-Tuning     
-👁️  Computer Vision (CNN/CV)   
-🎵  Audio ML & Speech AI        
-📄  Document Intelligence       
-🎤  Voice AI & Streaming       
-🔁  MLOps & Deployment          
-🕷️  ML-Powered Automation     
-```
-
----
-
-## 🧠 Currently Exploring
-
-- 🔬 **Agentic Reasoning** — Autonomous multi-step planning & tool use
-- ⚡ **LLM Inference Optimization** — Quantization, batching & efficient serving
-- 🎥 **Multimodal AI** — Vision-language + audio-visual reasoning pipelines
-- 🛡️ **AI Safety & Guardrails** — Red-teaming & safe LLM deployment
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/rohit-kumar-0993ab232">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://huggingface.co/rohitkumarai">
-  <img src="https://img.shields.io/badge/🤗%20HuggingFace-My%20Models-FFD21F?style=for-the-badge" />
-</a>
-&nbsp;
-<a href="https://rohitai.in">
-  <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-FF5733?style=for-the-badge&logo=About.me&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:rohitkrsoni1999@gmail.com">
-  <img src="https://img.shields.io/badge/Email-rohitkrsoni1999%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-⭐ **Open to AI Research Collaborations, LLM Engineering Roles & Intelligent Automation Projects**
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=Let's%20Build%20The%20Future%20of%20AI%20Together&fontSize=22&fontColor=a78bfa&animation=fadeIn&fontAlignY=65" />
-
-</div>
