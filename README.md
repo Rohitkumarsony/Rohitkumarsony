@@ -25,7 +25,7 @@ I like the work that starts **after** the demo works. What happens when the same
 
 These days I lead AI/ML development on a multilingual agentic assistant that works over both chat and real-time voice.
 
-> 🔒 Most of my production work lives in private repos. The projects below are described at a high level, with no client or internal details.
+> 🔒 Most of my production work lives in private repos. The projects below are described at a high level.
 
 ---
 
