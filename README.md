@@ -19,7 +19,7 @@
 
 ## 👋 Hey, I'm Rohit
 
-I'm an AI/ML engineer from Punjab, India, with about 3 years of building AI that real people use every day: agents that book and manage things, RAG search over large document sets, voice assistants you can talk to on a phone call, and the ML models and Spark/Kafka pipelines underneath.
+I'm an AI/ML engineer with about 3 years of building AI that real people use every day: agents that book and manage things, RAG search over large document sets, voice assistants you can talk to on a phone call, and the ML models and Spark/Kafka pipelines underneath.
 
 I like the work that starts **after** the demo works. What happens when the same user sends two messages at once? What if two workers grab the same lock in a different order? Why did that reply take six seconds? How do you let an LLM query a database without trusting it with the database? Most of what I build is about answering those questions properly.
 
